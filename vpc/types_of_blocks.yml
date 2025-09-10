@@ -1,0 +1,14 @@
+1. provider block
+2. terraform block
+3. backend block
+4. resource block
+5. variable block
+6. data block 
+7. output block
+8. locals block
+9. module block
+10. provisioner block 
+11. null resource block
+sudo yum install httpd
+
+
